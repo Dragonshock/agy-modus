@@ -43,11 +43,11 @@ Interactive `agy` sessions watch `~/.gemini/antigravity-cli/themes/` and hot-rel
   "colorScheme": "adaptive",
   "lightColorScheme": "Modus Operandi",
   "darkColorScheme": "Modus Vivendi",
-  "seasonalThemesOff": true
+  "seasonalThemesOff": "winter-2026"
 }
 ```
 
-Setting `"seasonalThemesOff": true` keeps the prompt divider on the plain Modus border color (`#9f9f9f` / `#646464`) instead of seasonal gradient bars.
+Setting `"seasonalThemesOff"` to the active seasonal theme ID (for example `"winter-2026"`, or toggling **Seasonal Themes** off in `/config`) keeps the prompt divider on the plain Modus border color (`#9f9f9f` / `#646464`) instead of seasonal gradient bars. Note that `seasonalThemesOff` expects a string ID, not a boolean.
 
 ## Optional: Fix Glamour v2 Headings & Inline-Code Gray Pills
 
